@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>หน้าแรก | พัทธพล ปานต๊ะระษี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif;background:#f4fbf6;color:#14352a}</style>
+<script>
+// ถ้ารูปโหลดไม่ได้ จะแสดงกรอบสีเขียวแทน (ไม่ให้รูปแตก)
+document.addEventListener('error',function(e){var i=e.target;if(i.tagName==='IMG'&&!i.dataset.f){i.dataset.f=1;i.src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%25' height='100%25' fill='%23d1fae5'/><text x='50%25' y='50%25' text-anchor='middle' fill='%23059669' font-size='28'>เปลี่ยนรูปที่นี่</text></svg>";}},true);
+</script>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-emerald-100">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-emerald-800 text-lg">พัทธพล <span class="text-emerald-500 font-normal">Portfolio</span></a>
+    <button id="mbtn" class="md:hidden p-2 rounded-lg hover:bg-emerald-50 text-xl" aria-label="เปิดเมนู">☰</button>
+    <!-- เมนูมุมขวาบน ลิงก์ครบทั้ง 5 หน้า -->
+    <nav id="menu" class="hidden md:flex absolute md:static top-16 inset-x-0 flex-col md:flex-row bg-white md:bg-transparent p-4 md:p-0 gap-1 border-b md:border-0 border-emerald-100">
+      <a data-p="index.html" href="index.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">หน้าแรก</a>
+      <a data-p="about.html" href="about.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ประวัติส่วนตัว</a>
+      <a data-p="projects.html" href="projects.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ผลงาน</a>
+      <a data-p="activities.html" href="activities.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">กิจกรรมและเกียรติบัตร</a>
+      <a data-p="contact.html" href="contact.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-12 pb-8 grid md:grid-cols-2 gap-12 items-center">
+  <div>
+    <p class="text-emerald-600 font-medium">สวัสดีครับ ผมชื่อ</p>
+    <h1 class="text-4xl md:text-6xl font-bold leading-tight mt-2 text-emerald-900">พัทธพล<br>ปานต๊ะระษี</h1>
+    <p class="mt-5 text-lg text-emerald-800/80 max-w-md">นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา สนใจการนำเทคโนโลยีมาแก้ปัญหาใกล้ตัว</p>
+    <p class="mt-4 inline-block bg-lime-200 text-emerald-900 px-4 py-2 rounded-xl text-sm font-medium">เป้าหมาย: คณะเทคนิคการแพทย์ สาขารังสีเทคนิค <!-- แก้ไขคณะ/สาขาเป้าหมายของคุณตรงนี้ --></p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="projects.html" class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 rounded-full font-medium">ดูผลงานของฉัน</a>
+      <a href="contact.html" class="border-2 border-emerald-600 text-emerald-700 hover:bg-emerald-50 px-6 py-3 rounded-full font-medium">ติดต่อฉัน</a>
+    </div>
+  </div>
+  <div class="relative max-w-sm mx-auto w-full">
+    <div class="absolute -bottom-4 -right-4 w-full h-full bg-lime-300 rounded-[2rem]"></div>
+    <!-- [IMG-01] เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+<img src="image/หน้า.jpg" alt="รูปโปรไฟล์ พัทธพล ปานต๊ะระษี" loading="lazy" class="relative w-full aspect-[4/5] object-cover rounded-[2rem]">
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-5 mt-16">
+  <div class="flex items-end justify-between mb-6">
+    <h2 class="text-2xl md:text-3xl font-bold text-emerald-900">ผลงานเด่น</h2>
+    <a href="projects.html" class="text-emerald-700 font-medium hover:underline">ดูผลงานทั้งหมด</a>
+  </div>
+  <div class="grid md:grid-cols-3 gap-6">
+    <a href="projects.html" class="group block bg-white rounded-2xl overflow-hidden border border-emerald-100 hover:shadow-lg transition">
+      <!-- [IMG-02] เปลี่ยนเป็นปกผลงานเด่นชิ้นที่ 1: images/project1.jpg -->
+<img src="image/กล้อง.jpg" alt="ปกผลงานระบบตรวจวัดคุณภาพน้ำ" loading="lazy" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+      <div class="p-5"><p class="text-xs text-emerald-600 font-medium">วิชาการ</p><h3 class="font-semibold text-lg mt-1">ส่องกล้องจุลทรรศน์&nbsp;</h3>
+      <p class="text-sm text-slate-600 mt-1">กิจกรรมในวิชาชีววิทยา&nbsp;</p>
+      </div></a>
+    <a href="projects.html" class="group block bg-white rounded-2xl overflow-hidden border border-emerald-100 hover:shadow-lg transition">
+      <!-- [IMG-03] เปลี่ยนเป็นปกผลงานเด่นชิ้นที่ 2: images/project2.jpg -->
+<img src="image/รด.jpg" alt="ปกผลงานแอปจัดตารางอ่านหนังสือ" loading="lazy" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+      <div class="p-5"><p class="text-xs text-emerald-600 font-medium">วิชาการ</p><h3 class="font-semibold text-lg mt-1">จิตอาสาโรงพยาบาลพระมงกุฎเกล้า&nbsp;</h3>
+      <p class="text-sm text-slate-600 mt-1">ช่วยดูแลผู้ป่วยโรงพยาบาลพระมงกุฎเกล้า&nbsp;</p>
+      </div></a>
+    <a href="projects.html" class="group block bg-white rounded-2xl overflow-hidden border border-emerald-100 hover:shadow-lg transition">
+      <!-- [IMG-04] เปลี่ยนเป็นปกผลงานเด่นชิ้นที่ 3: images/project6.jpg -->
+<img src="image/อาสาเด็ก.jpg" alt="ปกผลงานชมรมหุ่นยนต์" loading="lazy" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+      <div class="p-5"><p class="text-xs text-emerald-600 font-medium">กิจกรรม/สร้างสรรค์</p><h3 class="font-semibold text-lg mt-1">จิตอาสาโรงพยาบาลพระมงกุฎเกล้า</h3>
+      <p class="text-sm text-slate-600 mt-1">ช่วยดูแลเด็กเล็กที่ป่วย&nbsp;</p>
+      </div></a>
+  </div>
+</section>
+</main>
+<footer class="bg-emerald-900 text-emerald-50 mt-16">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid gap-6 md:grid-cols-2 items-center">
+    <div><p class="font-semibold text-lg">พัทธพล ปานต๊ะระษี</p>
+      <p class="text-emerald-200 text-sm">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p class="text-emerald-300 text-xs mt-2">Student Portfolio สำหรับ TCAS รอบ Portfolio</p></div>
+    <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm md:justify-end">
+      <a class="hover:text-lime-300" href="index.html">หน้าแรก</a><a class="hover:text-lime-300" href="about.html">ประวัติส่วนตัว</a>
+      <a class="hover:text-lime-300" href="projects.html">ผลงาน</a><a class="hover:text-lime-300" href="activities.html">กิจกรรมและเกียรติบัตร</a>
+      <a class="hover:text-lime-300" href="contact.html">ติดต่อ</a></div>
+  </div>
+  <p class="text-center text-xs text-emerald-300 border-t border-emerald-800 py-4">© 2026 พัทธพล ปานต๊ะระษี. All rights reserved.</p>
+</footer>
+<script>
+// เมนูมือถือ + ไฮไลต์เมนูของหน้าปัจจุบัน (Active)
+document.getElementById('mbtn').onclick=function(){document.getElementById('menu').classList.toggle('hidden');};
+var cur=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.nl').forEach(function(a){if(a.dataset.p===cur){a.classList.remove('text-emerald-900','hover:bg-emerald-100');a.classList.add('bg-emerald-600','text-white');}});
+</script>
+</body>
+</html>

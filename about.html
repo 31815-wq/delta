@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ประวัติส่วนตัว | พัทธพล ปานต๊ะระษี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif;background:#f4fbf6;color:#14352a}</style>
+<script>
+// ถ้ารูปโหลดไม่ได้ จะแสดงกรอบสีเขียวแทน (ไม่ให้รูปแตก)
+document.addEventListener('error',function(e){var i=e.target;if(i.tagName==='IMG'&&!i.dataset.f){i.dataset.f=1;i.src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%25' height='100%25' fill='%23d1fae5'/><text x='50%25' y='50%25' text-anchor='middle' fill='%23059669' font-size='28'>เปลี่ยนรูปที่นี่</text></svg>";}},true);
+</script>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-emerald-100">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-emerald-800 text-lg">พัทธพล <span class="text-emerald-500 font-normal">Portfolio</span></a>
+    <button id="mbtn" class="md:hidden p-2 rounded-lg hover:bg-emerald-50 text-xl" aria-label="เปิดเมนู">☰</button>
+    <!-- เมนูมุมขวาบน ลิงก์ครบทั้ง 5 หน้า -->
+    <nav id="menu" class="hidden md:flex absolute md:static top-16 inset-x-0 flex-col md:flex-row bg-white md:bg-transparent p-4 md:p-0 gap-1 border-b md:border-0 border-emerald-100">
+      <a data-p="index.html" href="index.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">หน้าแรก</a>
+      <a data-p="about.html" href="about.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ประวัติส่วนตัว</a>
+      <a data-p="projects.html" href="projects.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ผลงาน</a>
+      <a data-p="activities.html" href="activities.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">กิจกรรมและเกียรติบัตร</a>
+      <a data-p="contact.html" href="contact.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-12 grid md:grid-cols-5 gap-10 items-start">
+  <div class="md:col-span-2">
+    <!-- [IMG-05] เปลี่ยนเป็นรูปบรรยากาศการเรียน/รูปถ่ายของคุณ: images/about.jpg -->
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="นักเรียนกำลังเรียนและทำกิจกรรมร่วมกัน" loading="lazy" class="w-full aspect-square object-cover rounded-[2rem]">
+    <div class="mt-4 grid grid-cols-2 gap-3 text-center">
+      <div class="bg-white border border-emerald-100 rounded-2xl p-4"><p class="text-3xl font-bold text-emerald-600">3.85</p><p class="text-xs text-slate-500">GPAX (ตัวอย่าง)</p></div>
+      <div class="bg-lime-200 rounded-2xl p-4"><p class="text-3xl font-bold text-emerald-900">ม.6</p><p class="text-xs text-emerald-800">แผนการเรียนวิทย์-คณิต</p></div>
+    </div>
+  </div>
+  <div class="md:col-span-3">
+    <h1 class="text-3xl md:text-4xl font-bold text-emerald-900">ประวัติส่วนตัว</h1>
+    <p class="mt-4 leading-relaxed text-slate-700">ผม พัทธพล ปานต๊ะระษี อายุ 17 ปี กำลังศึกษาอยู่ชั้นมัธยมศึกษาปีที่ 6 ที่โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา ชอบเรียนคณิตศาสตร์และคอมพิวเตอร์ และชอบลงมือสร้างสิ่งที่ใช้งานได้จริง <!-- แก้ไขประวัติส่วนตัวของคุณ --></p>
+    <h2 class="text-xl font-semibold mt-8 text-emerald-800">ประวัติการศึกษา</h2>
+    <ul class="mt-3 space-y-3 border-l-2 border-emerald-300 pl-5">
+      <li><p class="font-medium">มัธยมศึกษาตอนปลาย (ม.4–ม.6)</p><p class="text-sm text-slate-600">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา · วิทย์-คณิต · GPAX 3.85</p></li>
+      <li><p class="font-medium">มัธยมศึกษาตอนต้น (ม.1–ม.3)</p><p class="text-sm text-slate-600">โรงเรียนเดิมของคุณ · GPA 3.90 <!-- แก้ไขชื่อโรงเรียนและเกรด --></p></li>
+    </ul>
+    <h2 class="text-xl font-semibold mt-8 text-emerald-800">Statement of Purpose</h2>
+    <blockquote class="mt-3 bg-white border-l-4 border-lime-400 rounded-r-2xl p-5 text-slate-700 leading-relaxed">ผมเริ่มสนใจวิศวกรรมคอมพิวเตอร์จากการเขียนโปรแกรมช่วยเพื่อนจัดตารางอ่านหนังสือ แล้วพบว่าโค้ดเพียงไม่กี่บรรทัดช่วยประหยัดเวลาให้คนจำนวนมากได้ ผมจึงอยากเรียนต่อในสาขานี้ เพื่อพัฒนาระบบที่แก้ปัญหาของชุมชนและโรงเรียน และตั้งใจนำความรู้กลับมาต่อยอดสู่สังคม <!-- แก้ไขเป็นข้อความของคุณเอง --></blockquote>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-5 mt-16">
+  <h2 class="text-2xl md:text-3xl font-bold text-emerald-900">ทักษะความสามารถ</h2>
+  <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+    <div class="bg-white border border-emerald-100 rounded-2xl p-5"><p class="text-3xl">💻</p><p class="font-semibold mt-2">การเขียนโปรแกรม (Python, JavaScript)</p><div class="h-2 bg-emerald-100 rounded-full mt-3"><div class="h-2 bg-emerald-500 rounded-full" style="width:85%"></div></div></div>
+    <div class="bg-white border border-emerald-100 rounded-2xl p-5"><p class="text-3xl">🧩</p><p class="font-semibold mt-2">การแก้ปัญหาเชิงตรรกะ</p><div class="h-2 bg-emerald-100 rounded-full mt-3"><div class="h-2 bg-emerald-500 rounded-full" style="width:90%"></div></div></div>
+    <div class="bg-white border border-emerald-100 rounded-2xl p-5"><p class="text-3xl">🌐</p><p class="font-semibold mt-2">ภาษาอังกฤษ (IELTS 6.5)</p><div class="h-2 bg-emerald-100 rounded-full mt-3"><div class="h-2 bg-emerald-500 rounded-full" style="width:75%"></div></div></div>
+    <div class="bg-white border border-emerald-100 rounded-2xl p-5"><p class="text-3xl">🤝</p><p class="font-semibold mt-2">การทำงานเป็นทีม</p><div class="h-2 bg-emerald-100 rounded-full mt-3"><div class="h-2 bg-emerald-500 rounded-full" style="width:88%"></div></div></div>
+    <div class="bg-white border border-emerald-100 rounded-2xl p-5"><p class="text-3xl">🎨</p><p class="font-semibold mt-2">ออกแบบสื่อและนำเสนอ</p><div class="h-2 bg-emerald-100 rounded-full mt-3"><div class="h-2 bg-emerald-500 rounded-full" style="width:70%"></div></div></div>
+    <div class="bg-white border border-emerald-100 rounded-2xl p-5"><p class="text-3xl">🏅</p><p class="font-semibold mt-2">ภาวะผู้นำ</p><div class="h-2 bg-emerald-100 rounded-full mt-3"><div class="h-2 bg-emerald-500 rounded-full" style="width:80%"></div></div></div>
+  </div>
+</section>
+</main>
+<footer class="bg-emerald-900 text-emerald-50 mt-16">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid gap-6 md:grid-cols-2 items-center">
+    <div><p class="font-semibold text-lg">พัทธพล ปานต๊ะระษี</p>
+      <p class="text-emerald-200 text-sm">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p class="text-emerald-300 text-xs mt-2">Student Portfolio สำหรับ TCAS รอบ Portfolio</p></div>
+    <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm md:justify-end">
+      <a class="hover:text-lime-300" href="index.html">หน้าแรก</a><a class="hover:text-lime-300" href="about.html">ประวัติส่วนตัว</a>
+      <a class="hover:text-lime-300" href="projects.html">ผลงาน</a><a class="hover:text-lime-300" href="activities.html">กิจกรรมและเกียรติบัตร</a>
+      <a class="hover:text-lime-300" href="contact.html">ติดต่อ</a></div>
+  </div>
+  <p class="text-center text-xs text-emerald-300 border-t border-emerald-800 py-4">© 2026 พัทธพล ปานต๊ะระษี. All rights reserved.</p>
+</footer>
+<script>
+// เมนูมือถือ + ไฮไลต์เมนูของหน้าปัจจุบัน (Active)
+document.getElementById('mbtn').onclick=function(){document.getElementById('menu').classList.toggle('hidden');};
+var cur=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.nl').forEach(function(a){if(a.dataset.p===cur){a.classList.remove('text-emerald-900','hover:bg-emerald-100');a.classList.add('bg-emerald-600','text-white');}});
+</script>
+</body>
+</html>

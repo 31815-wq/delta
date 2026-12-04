@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>กิจกรรมและเกียรติบัตร | พัทธพล ปานต๊ะระษี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif;background:#f4fbf6;color:#14352a}</style>
+<script>
+// ถ้ารูปโหลดไม่ได้ จะแสดงกรอบสีเขียวแทน (ไม่ให้รูปแตก)
+document.addEventListener('error',function(e){var i=e.target;if(i.tagName==='IMG'&&!i.dataset.f){i.dataset.f=1;i.src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%25' height='100%25' fill='%23d1fae5'/><text x='50%25' y='50%25' text-anchor='middle' fill='%23059669' font-size='28'>เปลี่ยนรูปที่นี่</text></svg>";}},true);
+</script>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-emerald-100">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-emerald-800 text-lg">พัทธพล <span class="text-emerald-500 font-normal">Portfolio</span></a>
+    <button id="mbtn" class="md:hidden p-2 rounded-lg hover:bg-emerald-50 text-xl" aria-label="เปิดเมนู">☰</button>
+    <!-- เมนูมุมขวาบน ลิงก์ครบทั้ง 5 หน้า -->
+    <nav id="menu" class="hidden md:flex absolute md:static top-16 inset-x-0 flex-col md:flex-row bg-white md:bg-transparent p-4 md:p-0 gap-1 border-b md:border-0 border-emerald-100">
+      <a data-p="index.html" href="index.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">หน้าแรก</a>
+      <a data-p="about.html" href="about.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ประวัติส่วนตัว</a>
+      <a data-p="projects.html" href="projects.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ผลงาน</a>
+      <a data-p="activities.html" href="activities.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">กิจกรรมและเกียรติบัตร</a>
+      <a data-p="contact.html" href="contact.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-12">
+  <h1 class="text-3xl md:text-4xl font-bold text-emerald-900">กิจกรรมและเกียรติบัตร</h1>
+  <h2 class="text-xl font-semibold mt-8 text-emerald-800">แกลเลอรีกิจกรรม</h2>
+  <p class="text-sm text-slate-600">คลิกที่รูปเพื่อขยายดู</p>
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+    <figure class="relative overflow-hidden rounded-2xl group"><!-- [IMG-12] เปลี่ยนเป็นรูปกิจกรรม (ค่ายวิชาการคณิตศาสตร์): images/activity1.jpg -->
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="ค่ายวิชาการคณิตศาสตร์" loading="lazy" class="lb w-full aspect-video object-cover cursor-zoom-in group-hover:scale-105 transition duration-500"><figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/80 p-3 text-white text-sm">ค่ายวิชาการคณิตศาสตร์</figcaption></figure>
+    <figure class="relative overflow-hidden rounded-2xl group"><!-- [IMG-13] เปลี่ยนเป็นรูปกิจกรรม (กิจกรรมจิตอาสาพัฒนาชุมชน): images/activity2.jpg -->
+<img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=80" alt="กิจกรรมจิตอาสาพัฒนาชุมชน" loading="lazy" class="lb w-full aspect-square object-cover cursor-zoom-in group-hover:scale-105 transition duration-500"><figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/80 p-3 text-white text-sm">กิจกรรมจิตอาสาพัฒนาชุมชน</figcaption></figure>
+    <figure class="relative overflow-hidden rounded-2xl group"><!-- [IMG-14] เปลี่ยนเป็นรูปกิจกรรม (ประชุมสภานักเรียน): images/activity3.jpg -->
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80" alt="ประชุมสภานักเรียน" loading="lazy" class="lb w-full aspect-square object-cover cursor-zoom-in group-hover:scale-105 transition duration-500"><figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/80 p-3 text-white text-sm">ประชุมสภานักเรียน</figcaption></figure>
+    <figure class="relative overflow-hidden rounded-2xl group"><!-- [IMG-15] เปลี่ยนเป็นรูปกิจกรรม (พิธีรับรางวัลเรียนดี): images/activity4.jpg -->
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80" alt="พิธีรับรางวัลเรียนดี" loading="lazy" class="lb w-full aspect-video object-cover cursor-zoom-in group-hover:scale-105 transition duration-500"><figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/80 p-3 text-white text-sm">พิธีรับรางวัลเรียนดี</figcaption></figure>
+    <figure class="relative overflow-hidden rounded-2xl group"><!-- [IMG-16] เปลี่ยนเป็นรูปกิจกรรม (กิจกรรมกีฬาสี): images/activity5.jpg -->
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" alt="กิจกรรมกีฬาสี" loading="lazy" class="lb w-full aspect-square object-cover cursor-zoom-in group-hover:scale-105 transition duration-500"><figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/80 p-3 text-white text-sm">กิจกรรมกีฬาสี</figcaption></figure>
+    <figure class="relative overflow-hidden rounded-2xl group"><!-- [IMG-17] เปลี่ยนเป็นรูปกิจกรรม (ค่ายผู้นำเยาวชน): images/activity6.jpg -->
+<img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80" alt="ค่ายผู้นำเยาวชน" loading="lazy" class="lb w-full aspect-video object-cover cursor-zoom-in group-hover:scale-105 transition duration-500"><figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/80 p-3 text-white text-sm">ค่ายผู้นำเยาวชน</figcaption></figure>
+  </div>
+  <h2 class="text-xl font-semibold mt-14 text-emerald-800">เกียรติบัตรและรางวัล</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-4">
+    <figure class="bg-white border border-emerald-100 rounded-2xl p-3"><!-- [IMG-18] เปลี่ยนเป็นรูปเกียรติบัตร (ชนะเลิศโครงงานวิทยาศาสตร์ ระดับโรงเรียน): images/cert1.jpg -->
+<img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตร: ชนะเลิศโครงงานวิทยาศาสตร์ ระดับโรงเรียน" loading="lazy" class="lb w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in"><figcaption class="text-sm font-medium text-center mt-3 pb-1">ชนะเลิศโครงงานวิทยาศาสตร์ ระดับโรงเรียน</figcaption></figure>
+    <figure class="bg-white border border-emerald-100 rounded-2xl p-3"><!-- [IMG-19] เปลี่ยนเป็นรูปเกียรติบัตร (รองชนะเลิศการแข่งขันหุ่นยนต์ ระดับจังหวัด): images/cert2.jpg -->
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตร: รองชนะเลิศการแข่งขันหุ่นยนต์ ระดับจังหวัด" loading="lazy" class="lb w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in"><figcaption class="text-sm font-medium text-center mt-3 pb-1">รองชนะเลิศการแข่งขันหุ่นยนต์ ระดับจังหวัด</figcaption></figure>
+    <figure class="bg-white border border-emerald-100 rounded-2xl p-3"><!-- [IMG-20] เปลี่ยนเป็นรูปเกียรติบัตร (เกียรติบัตรผ่านค่ายวิชาการคอมพิวเตอร์): images/cert3.jpg -->
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตร: เกียรติบัตรผ่านค่ายวิชาการคอมพิวเตอร์" loading="lazy" class="lb w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in"><figcaption class="text-sm font-medium text-center mt-3 pb-1">เกียรติบัตรผ่านค่ายวิชาการคอมพิวเตอร์</figcaption></figure>
+    <figure class="bg-white border border-emerald-100 rounded-2xl p-3"><!-- [IMG-21] เปลี่ยนเป็นรูปเกียรติบัตร (เกียรติบัตรจิตอาสา 50 ชั่วโมง): images/cert4.jpg -->
+<img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตร: เกียรติบัตรจิตอาสา 50 ชั่วโมง" loading="lazy" class="lb w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in"><figcaption class="text-sm font-medium text-center mt-3 pb-1">เกียรติบัตรจิตอาสา 50 ชั่วโมง</figcaption></figure>
+    <figure class="bg-white border border-emerald-100 rounded-2xl p-3"><!-- [IMG-22] เปลี่ยนเป็นรูปเกียรติบัตร (ผลการสอบภาษาอังกฤษ (IELTS)): images/cert5.jpg -->
+<img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตร: ผลการสอบภาษาอังกฤษ (IELTS)" loading="lazy" class="lb w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in"><figcaption class="text-sm font-medium text-center mt-3 pb-1">ผลการสอบภาษาอังกฤษ (IELTS)</figcaption></figure>
+    <figure class="bg-white border border-emerald-100 rounded-2xl p-3"><!-- [IMG-23] เปลี่ยนเป็นรูปเกียรติบัตร (เกียรติบัตรเรียนดี ตลอด 3 ปี): images/cert6.jpg -->
+<img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตร: เกียรติบัตรเรียนดี ตลอด 3 ปี" loading="lazy" class="lb w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in"><figcaption class="text-sm font-medium text-center mt-3 pb-1">เกียรติบัตรเรียนดี ตลอด 3 ปี</figcaption></figure>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lb" class="hidden fixed inset-0 z-50 bg-emerald-950/90 flex items-center justify-center p-4 cursor-zoom-out">
+  <button class="absolute top-4 right-5 text-white text-3xl" aria-label="ปิด">×</button>
+  <figure class="max-w-4xl w-full"><img id="lbImg" src="" alt="" class="w-full max-h-[80vh] object-contain rounded-xl"><figcaption id="lbCap" class="text-center text-white mt-3 text-sm"></figcaption></figure>
+</div>
+<script>
+var lb=document.getElementById('lb');
+document.querySelectorAll('.lb').forEach(function(i){i.onclick=function(){
+  document.getElementById('lbImg').src=i.src;document.getElementById('lbImg').alt=i.alt;
+  document.getElementById('lbCap').textContent=i.alt;lb.classList.remove('hidden');};});
+lb.onclick=function(){lb.classList.add('hidden');};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.add('hidden');});
+</script>
+</main>
+<footer class="bg-emerald-900 text-emerald-50 mt-16">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid gap-6 md:grid-cols-2 items-center">
+    <div><p class="font-semibold text-lg">พัทธพล ปานต๊ะระษี</p>
+      <p class="text-emerald-200 text-sm">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p class="text-emerald-300 text-xs mt-2">Student Portfolio สำหรับ TCAS รอบ Portfolio</p></div>
+    <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm md:justify-end">
+      <a class="hover:text-lime-300" href="index.html">หน้าแรก</a><a class="hover:text-lime-300" href="about.html">ประวัติส่วนตัว</a>
+      <a class="hover:text-lime-300" href="projects.html">ผลงาน</a><a class="hover:text-lime-300" href="activities.html">กิจกรรมและเกียรติบัตร</a>
+      <a class="hover:text-lime-300" href="contact.html">ติดต่อ</a></div>
+  </div>
+  <p class="text-center text-xs text-emerald-300 border-t border-emerald-800 py-4">© 2026 พัทธพล ปานต๊ะระษี. All rights reserved.</p>
+</footer>
+<script>
+// เมนูมือถือ + ไฮไลต์เมนูของหน้าปัจจุบัน (Active)
+document.getElementById('mbtn').onclick=function(){document.getElementById('menu').classList.toggle('hidden');};
+var cur=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.nl').forEach(function(a){if(a.dataset.p===cur){a.classList.remove('text-emerald-900','hover:bg-emerald-100');a.classList.add('bg-emerald-600','text-white');}});
+</script>
+</body>
+</html>

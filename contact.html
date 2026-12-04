@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ติดต่อ | พัทธพล ปานต๊ะระษี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif;background:#f4fbf6;color:#14352a}</style>
+<script>
+// ถ้ารูปโหลดไม่ได้ จะแสดงกรอบสีเขียวแทน (ไม่ให้รูปแตก)
+document.addEventListener('error',function(e){var i=e.target;if(i.tagName==='IMG'&&!i.dataset.f){i.dataset.f=1;i.src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%25' height='100%25' fill='%23d1fae5'/><text x='50%25' y='50%25' text-anchor='middle' fill='%23059669' font-size='28'>เปลี่ยนรูปที่นี่</text></svg>";}},true);
+</script>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-emerald-100">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-emerald-800 text-lg">พัทธพล <span class="text-emerald-500 font-normal">Portfolio</span></a>
+    <button id="mbtn" class="md:hidden p-2 rounded-lg hover:bg-emerald-50 text-xl" aria-label="เปิดเมนู">☰</button>
+    <!-- เมนูมุมขวาบน ลิงก์ครบทั้ง 5 หน้า -->
+    <nav id="menu" class="hidden md:flex absolute md:static top-16 inset-x-0 flex-col md:flex-row bg-white md:bg-transparent p-4 md:p-0 gap-1 border-b md:border-0 border-emerald-100">
+      <a data-p="index.html" href="index.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">หน้าแรก</a>
+      <a data-p="about.html" href="about.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ประวัติส่วนตัว</a>
+      <a data-p="projects.html" href="projects.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ผลงาน</a>
+      <a data-p="activities.html" href="activities.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">กิจกรรมและเกียรติบัตร</a>
+      <a data-p="contact.html" href="contact.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-12">
+  <h1 class="text-3xl md:text-4xl font-bold text-emerald-900">ติดต่อฉัน</h1>
+  <p class="mt-2 text-slate-600">สนใจสอบถามข้อมูลเพิ่มเติม หรือนัดสัมภาษณ์ ติดต่อได้ตามช่องทางด้านล่าง</p>
+  <div class="grid md:grid-cols-2 gap-10 mt-8">
+    <div>
+      <ul class="space-y-3">
+        <li class="bg-white border border-emerald-100 rounded-2xl p-4 flex gap-4 items-center"><span class="text-2xl">✉️</span><div><p class="text-xs text-slate-500">อีเมล</p><a class="font-medium hover:text-emerald-600" href="mailto:pattapon.example@email.com">pattapon.example@email.com</a></div></li>
+        <li class="bg-white border border-emerald-100 rounded-2xl p-4 flex gap-4 items-center"><span class="text-2xl">📞</span><div><p class="text-xs text-slate-500">เบอร์โทรศัพท์</p><a class="font-medium hover:text-emerald-600" href="tel:0800000000">080-000-0000</a></div></li>
+        <li class="bg-white border border-emerald-100 rounded-2xl p-4 flex gap-4 items-center"><span class="text-2xl">💬</span><div><p class="text-xs text-slate-500">Line ID</p><p class="font-medium">@pattapon.example</p></div></li>
+        <li class="bg-white border border-emerald-100 rounded-2xl p-4 flex gap-4 items-center"><span class="text-2xl">📷</span><div><p class="text-xs text-slate-500">Instagram</p><p class="font-medium">@pattapon.example</p></div></li>
+      </ul>
+      <div class="grid grid-cols-2 gap-4 mt-6">
+        <figure class="bg-white border border-emerald-100 rounded-2xl p-4 text-center"><!-- [IMG-24] เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png (ตอนนี้สร้างจาก api.qrserver.com ไม่ใช่ Unsplash) -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=065f46&data=https://line.me/ti/p/~yourlineid" alt="QR Code Line" class="w-full max-w-[160px] mx-auto aspect-square object-contain"><figcaption class="text-sm mt-2">QR Code Line</figcaption></figure>
+        <figure class="bg-white border border-emerald-100 rounded-2xl p-4 text-center"><!-- [IMG-25] เปลี่ยนเป็นรูป QR Code Instagram ของคุณ: images/qr-instagram.png (ตอนนี้สร้างจาก api.qrserver.com ไม่ใช่ Unsplash) -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=065f46&data=https://instagram.com/yourusername" alt="QR Code Instagram" class="w-full max-w-[160px] mx-auto aspect-square object-contain"><figcaption class="text-sm mt-2">QR Code Instagram</figcaption></figure>
+      </div>
+    </div>
+    <form id="cf" class="bg-white border border-emerald-100 rounded-3xl p-6 md:p-8 space-y-4 self-start">
+      <h2 class="text-xl font-semibold text-emerald-800">ส่งข้อความถึงฉัน</h2>
+      <div><label for="n" class="text-sm font-medium">ชื่อ</label><input id="n" required class="mt-1 w-full border border-emerald-200 rounded-xl px-4 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-400"></div>
+      <div><label for="e" class="text-sm font-medium">อีเมล</label><input id="e" type="email" required class="mt-1 w-full border border-emerald-200 rounded-xl px-4 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-400"></div>
+      <div><label for="m" class="text-sm font-medium">ข้อความ</label><textarea id="m" rows="5" required class="mt-1 w-full border border-emerald-200 rounded-xl px-4 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-400"></textarea></div>
+      <button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-medium py-3 rounded-full">ส่งข้อความ</button>
+      <p id="ok" class="hidden text-emerald-700 bg-lime-100 rounded-xl p-3 text-sm">ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อมาครับ</p>
+    </form>
+  </div>
+</section>
+<script>
+// ฟอร์มนี้เป็นตัวอย่าง (ยังไม่ส่งข้อมูลจริง) ถ้าต้องการให้ส่งอีเมลจริง ให้ใช้บริการอย่าง Formspree แล้วเปลี่ยนเป็น <form action="...">
+document.getElementById('cf').onsubmit=function(e){e.preventDefault();document.getElementById('ok').classList.remove('hidden');this.reset();};
+</script>
+</main>
+<footer class="bg-emerald-900 text-emerald-50 mt-16">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid gap-6 md:grid-cols-2 items-center">
+    <div><p class="font-semibold text-lg">พัทธพล ปานต๊ะระษี</p>
+      <p class="text-emerald-200 text-sm">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p class="text-emerald-300 text-xs mt-2">Student Portfolio สำหรับ TCAS รอบ Portfolio</p></div>
+    <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm md:justify-end">
+      <a class="hover:text-lime-300" href="index.html">หน้าแรก</a><a class="hover:text-lime-300" href="about.html">ประวัติส่วนตัว</a>
+      <a class="hover:text-lime-300" href="projects.html">ผลงาน</a><a class="hover:text-lime-300" href="activities.html">กิจกรรมและเกียรติบัตร</a>
+      <a class="hover:text-lime-300" href="contact.html">ติดต่อ</a></div>
+  </div>
+  <p class="text-center text-xs text-emerald-300 border-t border-emerald-800 py-4">© 2026 พัทธพล ปานต๊ะระษี. All rights reserved.</p>
+</footer>
+<script>
+// เมนูมือถือ + ไฮไลต์เมนูของหน้าปัจจุบัน (Active)
+document.getElementById('mbtn').onclick=function(){document.getElementById('menu').classList.toggle('hidden');};
+var cur=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.nl').forEach(function(a){if(a.dataset.p===cur){a.classList.remove('text-emerald-900','hover:bg-emerald-100');a.classList.add('bg-emerald-600','text-white');}});
+</script>
+</body>
+</html>

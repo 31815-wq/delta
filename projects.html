@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผลงาน | พัทธพล ปานต๊ะระษี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif;background:#f4fbf6;color:#14352a}</style>
+<script>
+// ถ้ารูปโหลดไม่ได้ จะแสดงกรอบสีเขียวแทน (ไม่ให้รูปแตก)
+document.addEventListener('error',function(e){var i=e.target;if(i.tagName==='IMG'&&!i.dataset.f){i.dataset.f=1;i.src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%25' height='100%25' fill='%23d1fae5'/><text x='50%25' y='50%25' text-anchor='middle' fill='%23059669' font-size='28'>เปลี่ยนรูปที่นี่</text></svg>";}},true);
+</script>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-emerald-100">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-emerald-800 text-lg">พัทธพล <span class="text-emerald-500 font-normal">Portfolio</span></a>
+    <button id="mbtn" class="md:hidden p-2 rounded-lg hover:bg-emerald-50 text-xl" aria-label="เปิดเมนู">☰</button>
+    <!-- เมนูมุมขวาบน ลิงก์ครบทั้ง 5 หน้า -->
+    <nav id="menu" class="hidden md:flex absolute md:static top-16 inset-x-0 flex-col md:flex-row bg-white md:bg-transparent p-4 md:p-0 gap-1 border-b md:border-0 border-emerald-100">
+      <a data-p="index.html" href="index.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">หน้าแรก</a>
+      <a data-p="about.html" href="about.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ประวัติส่วนตัว</a>
+      <a data-p="projects.html" href="projects.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ผลงาน</a>
+      <a data-p="activities.html" href="activities.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">กิจกรรมและเกียรติบัตร</a>
+      <a data-p="contact.html" href="contact.html" class="nl px-4 py-2 rounded-full text-sm font-medium text-emerald-900 hover:bg-emerald-100">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-12">
+  <h1 class="text-3xl md:text-4xl font-bold text-emerald-900">ผลงานและโครงงาน</h1>
+  <p class="mt-2 text-slate-600">เลือกหมวดหมู่ แล้วกด "ดูรายละเอียด" เพื่อดูภาพขนาดใหญ่และข้อมูลเพิ่มเติม</p>
+  <div class="flex flex-wrap gap-2 mt-6">
+    <button class="fb px-5 py-2 rounded-full text-sm font-medium bg-emerald-600 text-white" data-f="all">ทั้งหมด</button>
+    <button class="fb px-5 py-2 rounded-full text-sm font-medium bg-white border border-emerald-200 text-emerald-800" data-f="academic">วิชาการ</button>
+    <button class="fb px-5 py-2 rounded-full text-sm font-medium bg-white border border-emerald-200 text-emerald-800" data-f="activity">กิจกรรม/สร้างสรรค์</button>
+  </div>
+  <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+    <article data-cat="academic" class="pc bg-white rounded-2xl overflow-hidden border border-emerald-100 flex flex-col">
+      <!-- [IMG-06] เปลี่ยนเป็นปกผลงานชิ้นที่ 1: images/project1.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80" alt="ปกโครงงานตรวจวัดคุณภาพน้ำ" loading="lazy" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><p class="text-xs text-emerald-600 font-medium">วิชาการ</p>
+        <h3 class="font-semibold text-lg mt-1">ระบบตรวจวัดคุณภาพน้ำอัจฉริยะ</h3><p class="text-sm text-slate-600 mt-1 flex-1">ใช้เซนเซอร์ IoT แจ้งเตือนคุณภาพน้ำแบบเรียลไทม์</p>
+        <button class="more mt-4 self-start bg-emerald-600 hover:bg-emerald-700 text-white text-sm px-4 py-2 rounded-full" data-desc="โครงงานวิทยาศาสตร์ที่ใช้บอร์ด ESP32 และเซนเซอร์วัดค่า pH และความขุ่นของน้ำ ส่งข้อมูลขึ้นแดชบอร์ดและแจ้งเตือนผ่านมือถือ ได้รับรางวัลชนะเลิศการประกวดโครงงานระดับโรงเรียน ปี 2568 บทบาท: หัวหน้าทีม พัฒนาโปรแกรมและวิเคราะห์ข้อมูล">ดูรายละเอียด</button></div>
+    </article>
+    <article data-cat="academic" class="pc bg-white rounded-2xl overflow-hidden border border-emerald-100 flex flex-col">
+      <!-- [IMG-07] เปลี่ยนเป็นปกผลงานชิ้นที่ 2: images/project2.jpg -->
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80" alt="ปกแอปจัดตารางอ่านหนังสือ" loading="lazy" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><p class="text-xs text-emerald-600 font-medium">วิชาการ</p>
+        <h3 class="font-semibold text-lg mt-1">แอปจัดตารางอ่านหนังสือ</h3><p class="text-sm text-slate-600 mt-1 flex-1">ช่วยเพื่อนวางแผนอ่านหนังสือตามวันสอบ</p>
+        <button class="more mt-4 self-start bg-emerald-600 hover:bg-emerald-700 text-white text-sm px-4 py-2 rounded-full" data-desc="เว็บแอปที่คำนวณเวลาอ่านจากวันสอบและความยากของวิชา มีผู้ใช้จริงในโรงเรียนกว่า 120 คน เขียนด้วย JavaScript และ Firebase รับฟีดแบ็กจากผู้ใช้มาปรับปรุง 3 รอบ">ดูรายละเอียด</button></div>
+    </article>
+    <article data-cat="academic" class="pc bg-white rounded-2xl overflow-hidden border border-emerald-100 flex flex-col">
+      <!-- [IMG-08] เปลี่ยนเป็นปกผลงานชิ้นที่ 3: images/project3.jpg -->
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="ปกงานวิจัยเวลาหน้าจอ" loading="lazy" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><p class="text-xs text-emerald-600 font-medium">วิชาการ</p>
+        <h3 class="font-semibold text-lg mt-1">งานวิจัยการใช้เวลาหน้าจอของนักเรียน</h3><p class="text-sm text-slate-600 mt-1 flex-1">วิเคราะห์ข้อมูลสำรวจด้วยสถิติและ Python</p>
+        <button class="more mt-4 self-start bg-emerald-600 hover:bg-emerald-700 text-white text-sm px-4 py-2 rounded-full" data-desc="งานวิจัยรายวิชาโครงงาน สำรวจนักเรียน 200 คน วิเคราะห์ความสัมพันธ์ระหว่างเวลาหน้าจอกับผลการเรียนด้วยสถิติเชิงพรรณนาและ Python (pandas) นำเสนอผลในงานวิชาการของโรงเรียน">ดูรายละเอียด</button></div>
+    </article>
+    <article data-cat="activity" class="pc bg-white rounded-2xl overflow-hidden border border-emerald-100 flex flex-col">
+      <!-- [IMG-09] เปลี่ยนเป็นปกผลงานชิ้นที่ 4: images/project4.jpg -->
+<img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=900&q=80" alt="ปกโครงการจิตอาสา" loading="lazy" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><p class="text-xs text-emerald-600 font-medium">กิจกรรม/สร้างสรรค์</p>
+        <h3 class="font-semibold text-lg mt-1">โครงการจิตอาสาสอนน้อง</h3><p class="text-sm text-slate-600 mt-1 flex-1">สอนน้องในชุมชนด้านคณิตศาสตร์และคอมพิวเตอร์</p>
+        <button class="more mt-4 self-start bg-emerald-600 hover:bg-emerald-700 text-white text-sm px-4 py-2 rounded-full" data-desc="จัดค่ายสอนคณิตศาสตร์และคอมพิวเตอร์เบื้องต้นให้นักเรียนประถมในชุมชน 2 วัน มีน้องเข้าร่วม 40 คน บทบาท: ผู้ประสานงานและวิทยากร">ดูรายละเอียด</button></div>
+    </article>
+    <article data-cat="activity" class="pc bg-white rounded-2xl overflow-hidden border border-emerald-100 flex flex-col">
+      <!-- [IMG-10] เปลี่ยนเป็นปกผลงานชิ้นที่ 5: images/project5.jpg -->
+<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80" alt="ปกแคมเปญโปสเตอร์" loading="lazy" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><p class="text-xs text-emerald-600 font-medium">กิจกรรม/สร้างสรรค์</p>
+        <h3 class="font-semibold text-lg mt-1">แคมเปญโปสเตอร์ลดขยะพลาสติก</h3><p class="text-sm text-slate-600 mt-1 flex-1">ออกแบบสื่อรณรงค์ลดขยะในโรงเรียน</p>
+        <button class="more mt-4 self-start bg-emerald-600 hover:bg-emerald-700 text-white text-sm px-4 py-2 rounded-full" data-desc="ออกแบบโปสเตอร์และสื่อโซเชียลเพื่อรณรงค์ลดขยะพลาสติกในโรงเรียน ใช้ Canva และ Figma ผลคือปริมาณขยะพลาสติกในโรงอาหารลดลงประมาณ 30%">ดูรายละเอียด</button></div>
+    </article>
+    <article data-cat="activity" class="pc bg-white rounded-2xl overflow-hidden border border-emerald-100 flex flex-col">
+      <!-- [IMG-11] เปลี่ยนเป็นปกผลงานชิ้นที่ 6: images/project6.jpg -->
+<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=80" alt="ปกชมรมหุ่นยนต์" loading="lazy" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><p class="text-xs text-emerald-600 font-medium">กิจกรรม/สร้างสรรค์</p>
+        <h3 class="font-semibold text-lg mt-1">ชมรมหุ่นยนต์โรงเรียน</h3><p class="text-sm text-slate-600 mt-1 flex-1">ผู้นำทีมสร้างหุ่นยนต์เข้าแข่งขัน</p>
+        <button class="more mt-4 self-start bg-emerald-600 hover:bg-emerald-700 text-white text-sm px-4 py-2 rounded-full" data-desc="ประธานชมรมหุ่นยนต์ นำทีมออกแบบและเขียนโปรแกรมหุ่นยนต์เก็บของ เข้าแข่งขันระดับจังหวัดและได้รางวัลรองชนะเลิศอันดับ 1">ดูรายละเอียด</button></div>
+    </article>
+  </div>
+</section>
+
+<!-- Modal แสดงรายละเอียดผลงาน (ใช้รูปเดียวกับการ์ด จึงเปลี่ยนรูปที่การ์ดที่เดียวพอ) -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-emerald-950/70 p-4 overflow-y-auto" role="dialog" aria-modal="true">
+  <div class="bg-white rounded-3xl max-w-3xl mx-auto my-8 overflow-hidden">
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover">
+    <div class="p-6 md:p-8">
+      <p id="mCat" class="text-sm text-emerald-600 font-medium"></p>
+      <h2 id="mTitle" class="text-2xl font-bold mt-1 text-emerald-900"></h2>
+      <p id="mDesc" class="mt-3 text-slate-700 leading-relaxed"></p>
+      <button id="mClose" class="mt-6 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-full">ปิด</button>
+    </div>
+  </div>
+</div>
+<script>
+var fbs=document.querySelectorAll('.fb'),pcs=document.querySelectorAll('.pc');
+fbs.forEach(function(b){b.onclick=function(){
+  fbs.forEach(function(x){x.className='fb px-5 py-2 rounded-full text-sm font-medium bg-white border border-emerald-200 text-emerald-800';});
+  b.className='fb px-5 py-2 rounded-full text-sm font-medium bg-emerald-600 text-white';
+  pcs.forEach(function(c){c.classList.toggle('hidden',b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f);});
+};});
+var modal=document.getElementById('modal');
+document.querySelectorAll('.more').forEach(function(b){b.onclick=function(){
+  var c=b.closest('.pc'),im=c.querySelector('img');
+  document.getElementById('mImg').src=im.src;document.getElementById('mImg').alt=im.alt;
+  document.getElementById('mCat').textContent=c.querySelector('p').textContent;
+  document.getElementById('mTitle').textContent=c.querySelector('h3').textContent;
+  document.getElementById('mDesc').textContent=b.dataset.desc;
+  modal.classList.remove('hidden');document.body.style.overflow='hidden';
+};});
+function closeM(){modal.classList.add('hidden');document.body.style.overflow='';}
+document.getElementById('mClose').onclick=closeM;
+modal.onclick=function(e){if(e.target===modal)closeM();};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeM();});
+</script>
+</main>
+<footer class="bg-emerald-900 text-emerald-50 mt-16">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid gap-6 md:grid-cols-2 items-center">
+    <div><p class="font-semibold text-lg">พัทธพล ปานต๊ะระษี</p>
+      <p class="text-emerald-200 text-sm">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <p class="text-emerald-300 text-xs mt-2">Student Portfolio สำหรับ TCAS รอบ Portfolio</p></div>
+    <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm md:justify-end">
+      <a class="hover:text-lime-300" href="index.html">หน้าแรก</a><a class="hover:text-lime-300" href="about.html">ประวัติส่วนตัว</a>
+      <a class="hover:text-lime-300" href="projects.html">ผลงาน</a><a class="hover:text-lime-300" href="activities.html">กิจกรรมและเกียรติบัตร</a>
+      <a class="hover:text-lime-300" href="contact.html">ติดต่อ</a></div>
+  </div>
+  <p class="text-center text-xs text-emerald-300 border-t border-emerald-800 py-4">© 2026 พัทธพล ปานต๊ะระษี. All rights reserved.</p>
+</footer>
+<script>
+// เมนูมือถือ + ไฮไลต์เมนูของหน้าปัจจุบัน (Active)
+document.getElementById('mbtn').onclick=function(){document.getElementById('menu').classList.toggle('hidden');};
+var cur=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.nl').forEach(function(a){if(a.dataset.p===cur){a.classList.remove('text-emerald-900','hover:bg-emerald-100');a.classList.add('bg-emerald-600','text-white');}});
+</script>
+</body>
+</html>
